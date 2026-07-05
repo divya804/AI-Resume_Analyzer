@@ -1,0 +1,304 @@
+/* ==========================================================
+   GOOGLE FONT
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* ==========================================================
+   MAIN PAGE
+========================================================== */
+
+html,
+body,
+[class*="css"]{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#08111F;
+
+    color:white;
+
+}
+
+/* Remove Streamlit Header */
+
+header{
+
+    visibility:hidden;
+
+}
+
+footer{
+
+    visibility:hidden;
+
+}
+
+#MainMenu{
+
+    visibility:hidden;
+
+}
+
+/* Main */
+
+.main{
+
+    background:#08111F;
+
+}
+
+/* ==========================================================
+   TITLE
+========================================================== */
+
+.title{
+
+    color:white;
+
+    font-size:46px;
+
+    font-weight:700;
+
+    margin-bottom:8px;
+
+}
+
+.subtitle{
+
+    color:#9CA3AF;
+
+    font-size:18px;
+
+}
+
+.description{
+
+    color:#7C8799;
+
+}
+
+/* ==========================================================
+   GLASS CARD
+========================================================== */
+
+.glass-card{
+
+    background:rgba(17,25,40,.82);
+
+    backdrop-filter:blur(16px);
+
+    border-radius:22px;
+
+    border:1px solid rgba(255,255,255,.06);
+
+    padding:25px;
+
+    box-shadow:
+
+    0px 10px 30px rgba(0,0,0,.30);
+
+    margin-bottom:25px;
+
+}
+
+/* ==========================================================
+   SIDEBAR CARD
+========================================================== */
+
+.sidebar-card{
+
+    background:#0E1729;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    border:1px solid rgba(255,255,255,.05);
+
+    box-shadow:0 5px 18px rgba(0,0,0,.25);
+
+}
+
+/* ==========================================================
+   SECTION TITLE
+========================================================== */
+
+.section-title{
+
+    color:white;
+
+    font-size:28px;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+
+}
+
+/* ==========================================================
+   SMALL TITLE
+========================================================== */
+
+.small-title{
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+/* ==========================================================
+   DIVIDER
+========================================================== */
+
+.vertical-divider{
+
+    width:1px;
+
+    background:rgba(255,255,255,.08);
+
+}
+
+/* ==========================================================
+   BUTTON
+========================================================== */
+
+.stButton>button{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:14px;
+
+    font-weight:600;
+
+    color:white;
+
+    background:linear-gradient(90deg,#2563EB,#3B82F6);
+
+}
+
+.stButton>button:hover{
+
+    background:linear-gradient(90deg,#1D4ED8,#2563EB);
+
+}
+
+/* ==========================================================
+   TABLE
+========================================================== */
+
+table{
+
+    color:white;
+
+}
+
+/* ==========================================================
+   METRIC
+========================================================== */
+
+[data-testid="metric-container"]{
+
+    background:transparent;
+
+    border:none;
+
+}
+
+/* ==========================================================
+   PROGRESS BAR
+========================================================== */
+
+.stProgress>div>div>div>div{
+
+    border-radius:25px;
+
+}
+
+/* ==========================================================
+   FILE UPLOADER
+========================================================== */
+
+[data-testid="stFileUploader"]{
+
+    border-radius:18px;
+
+    border:2px dashed #3B82F6;
+
+    padding:18px;
+
+    background:#111827;
+
+}
+
+/* Center upload area */
+
+[data-testid="stFileUploader"]{
+    width:100%;
+}
+
+[data-testid="stFileUploaderDropzone"]{
+    background:#111827;
+    border:2px dashed #3B82F6;
+    border-radius:20px;
+    padding:40px;
+}
+
+[data-testid="stFileUploader"] section{
+    justify-content:center;
+}
+
+/* ===========================
+   Sticky Header
+=========================== */
+
+.sticky-header{
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 999;
+
+    background: #08111F;
+
+    padding-bottom: 15px;
+
+}
+
+/* ===========================
+   Sticky Sidebar
+=========================== */
+
+.sticky-sidebar{
+
+    position: sticky;
+
+    top: 20px;
+
+}
+
+.glass-card{
+
+    background:rgba(17,25,40,.85);
+
+    backdrop-filter:blur(14px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:18px;
+
+    padding:22px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.35);
+
+}
